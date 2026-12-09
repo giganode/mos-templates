@@ -1,0 +1,12 @@
+{
+  "name": "PWM Fan Control",
+  "description": "PWM fan control with custom fan curves, powered by fan2go",
+  "category": ["System"],
+  "repository": "https://github.com/giganode/mos-pwmfancontrol",
+  "architecture": ["amd64"],
+  "driver": false,
+  "icon": "https://raw.githubusercontent.com/markusressel/fan2go/0.16.0/screenshots/fan2go_icon.svg",
+  "author": "giganode",
+  "homepage": "https://github.com/markusressel/fan2go",
+  "support": "https://github.com/giganode/mos-pwmfancontrol/issues"
+}
