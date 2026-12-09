@@ -5,7 +5,7 @@
   "repository": "https://github.com/giganode/mos-pwmfancontrol",
   "architecture": ["amd64"],
   "driver": false,
-  "icon": "mdi-fan",
+  "icon": "https://raw.githubusercontent.com/giganode/mos-templates/main/images/pwmfancontrol.svg",
   "author": "giganode",
   "homepage": "https://github.com/markusressel/fan2go",
   "support": "https://github.com/giganode/mos-pwmfancontrol/issues"
